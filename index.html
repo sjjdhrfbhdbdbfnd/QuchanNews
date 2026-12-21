@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شهر قوچان | پایگاه خبری</title>
+<meta name="description" content="آخرین اخبار و رویدادهای شهر قوچان">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+:root {
+ --blue:#123b65;
+ --red:#d92d36;
+ --bg:#f3f5f8;
+ --text:#202b38;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:'Vazirmatn',Tahoma,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+}
+a{text-decoration:none;color:inherit}
+.top{
+ background:#102e4d;
+ color:white;
+ padding:9px 5%;
+ font-size:12px;
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+}
+.header{
+ background:white;
+ padding:17px 5%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{
+ width:48px;height:48px;
+ background:var(--blue);
+ color:white;
+ display:grid;place-items:center;
+ border-radius:12px;
+ font-size:25px;font-weight:bold;
+}
+.logo h1{font-size:22px;margin:0;color:var(--blue)}
+.logo p{font-size:11px;margin:3px 0;color:#777}
+.header button{
+ background:var(--blue);
+ color:white;border:0;
+ padding:11px 18px;
+ border-radius:8px;
+ font-family:inherit;
+ cursor:pointer;
+}
+nav{
+ background:var(--blue);
+ color:white;
+ padding:0 5%;
+ display:flex;
+ overflow-x:auto;
+}
+nav a{
+ padding:15px 17px;
+ white-space:nowrap;
+ font-size:13px;
+}
+nav a:hover{background:#204f7e}
+.container{max-width:1150px;margin:auto;padding:20px 15px}
+.breaking{
+ background:white;
+ border:1px solid #eee;
+ border-radius:9px;
+ display:flex;align-items:center;
+ overflow:hidden;
+ margin-bottom:22px;
+}
+.breaking strong{
+ background:var(--red);
+ color:white;
+ padding:13px 17px;
+ white-space:nowrap;
+ font-size:13px;
+}
+.breaking span{padding:10px 15px;font-size:13px}
+.hero{
+ background:linear-gradient(90deg,#102e4d,#24618f);
+ color:white;
+ padding:35px 25px;
+ border-radius:13px;
+ margin-bottom:25px;
+}
+.hero h2{font-size:27px;margin:0 0 12px}
+.hero p{color:#d9e6f2;font-size:14px;line-height:2}
+.hero a{
+ display:inline-block;
+ background:white;color:var(--blue);
+ padding:10px 17px;border-radius:7px;
+ font-size:13px;font-weight:bold;
+}
+.section-title{
+ display:flex;justify-content:space-between;
+ align-items:center;margin:25px 0 15px;
+}
+.section-title h2{
+ font-size:19px;margin:0;
+ border-right:4px solid var(--red);
+ padding-right:10px;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:17px;
+}
+.card{
+ background:white;
+ border-radius:11px;
+ overflow:hidden;
+ box-shadow:0 2px 10px #00000008;
+}
+.card img{
+ width:100%;height:180px;
+ object-fit:cover;background:#dce5ec;
+}
+.card-content{padding:15px}
+.tag{
+ color:var(--red);font-size:11px;font-weight:bold;
+}
+.card h3{font-size:15px;line-height:1.9;margin:9px 0}
+.card p{font-size:12px;color:#777;line-height:2}
+.meta{font-size:11px;color:#999;margin-top:12px}
+.search{
+ width:100%;padding:13px;
+ border:1px solid #ddd;border-radius:8px;
+ font-family:inherit;margin-bottom:15px;
+}
+.categories{
+ display:flex;gap:9px;overflow-x:auto;
+ margin:15px 0 20px;
+}
+.categories button{
+ white-space:nowrap;
+ border:1px solid #ddd;
+ background:white;border-radius:20px;
+ padding:9px 15px;font-family:inherit;
+ cursor:pointer;
+}
+.categories button.active{
+ background:var(--blue);color:white;
+}
+.empty{
+ background:white;padding:30px;
+ text-align:center;border-radius:10px;
+ display:none;
+}
+footer{
+ background:#102e4d;color:white;
+ padding:35px 6%;margin-top:35px;
+ line-height:2.2;font-size:13px;
+}
+footer h2{font-size:20px}
+footer a{color:#bcd9f3}
+.admin{
+ background:white;padding:20px;
+ border-radius:10px;margin-top:25px;
+}
+.admin input,.admin textarea,.admin select{
+ width:100%;padding:12px;
+ margin:7px 0 12px;
+ border:1px solid #ddd;border-radius:7px;
+ font-family:inherit;
+}
+.admin button{
+ background:var(--blue);color:white;
+ border:0;padding:12px 20px;
+ border-radius:7px;font-family:inherit;
+ cursor:pointer;
+}
+@media(max-width:700px){
+ .grid{grid-template-columns:1fr}
+ .header{padding:13px 4%}
+ .logo h1{font-size:18px}
+ .hero h2{font-size:22px}
+ .top{font-size:10px}
+ .card img{height:200px}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+ <span>پایگاه خبری شهر قوچان</span>
+ <span id="date">در حال دریافت تاریخ...</span>
+</div>
+
+<header class="header">
+ <div class="logo">
+  <div class="logo-icon">ق</div>
+  <div>
+   <h1>شهر قوچان</h1>
+   <p>از دل مردم برای مردم</p>
+  </div>
+ </div>
+ <button onclick="document.getElementById('search').focus()">جست‌وجوی اخبار</button>
+</header>
+
+<nav>
+ <a href="#">صفحه اصلی</a>
+ <a href="#news">آخرین اخبار</a>
+ <a href="#news" onclick="filterNews('شهری')">اخبار شهری</a>
+ <a href="#news" onclick="filterNews('اجتماعی')">اجتماعی</a>
+ <a href="#news" onclick="filterNews('اقتصادی')">اقتصادی</a>
+ <a href="#news" onclick="filterNews('ورزشی')">ورزشی</a>
+ <a href="#about">درباره ما</a>
+</nav>
+
+<main class="container">
+
+ <div class="breaking">
+  <strong>خبر فوری</strong>
+  <span>به پایگاه خبری شهر قوچان خوش آمدید.</span>
+ </div>
+
+ <section class="hero">
+  <h2>آخرین اخبار شهر قوچان</h2>
+  <p>
+   تازه‌ترین اخبار، رویدادها و گزارش‌های خبری شهرستان قوچان
+   را در پایگاه خبری شهر قوچان دنبال کنید.
+  </p>
+  <a href="#news">مشاهده آخرین اخبار ←</a>
+ </section>
+
+ <div class="section-title">
+  <h2>جست‌وجو در اخبار</h2>
+ </div>
+ <input class="search" id="search" placeholder="عنوان یا موضوع خبر را جست‌وجو کنید..." oninput="renderNews()">
+
+ <div class="categories">
+  <button class="active" onclick="filterNews('همه',this)">همه اخبار</button>
+  <button onclick="filterNews('شهری',this)">شهری</button>
+  <button onclick="filterNews('اجتماعی',this)">اجتماعی</button>
+  <button onclick="filterNews('اقتصادی',this)">اقتصادی</button>
+  <button onclick="filterNews('ورزشی',this)">ورزشی</button>
+  <button onclick="filterNews('فرهنگی',this)">فرهنگی</button>
+ </div>
+
+ <div class="section-title" id="news">
+  <h2>آخرین اخبار</h2>
+  <span style="font-size:11px;color:#888">شهر قوچان</span>
+ </div>
+
+ <div class="grid" id="newsGrid"></div>
+ <div class="empty" id="empty">خبری با این مشخصات پیدا نشد.</div>
+
+ <section class="admin">
+  <h3>ثبت خبر جدید (مدیریت محلی)</h3>
+  <p style="font-size:12px;color:#888">
+   این بخش فقط برای آزمایش در مرورگر است و هنوز پنل مدیریت آنلاین نیست.
+  </p>
+  <input id="title" placeholder="عنوان خبر">
+  <select id="category">
+   <option>شهری</option>
+   <option>اجتماعی</option>
+   <option>اقتصادی</option>
+   <option>ورزشی</option>
+   <option>فرهنگی</option>
+  </select>
+  <input id="image" placeholder="لینک تصویر خبر (اختیاری)">
+  <textarea id="description" rows="4" placeholder="متن کوتاه خبر"></textarea>
+  <button onclick="addNews()">ثبت خبر</button>
+ </section>
+
+</main>
+
+<footer id="about">
+ <h2>شهر قوچان</h2>
+ <p>پایگاه خبری شهر قوچان؛ از دل مردم برای مردم.</p>
+ <p>انتشار تازه‌ترین اخبار و رویدادهای شهرستان قوچان</p>
+ <p>ارتباط با مدیریت:
+  <a href="https://rubika.ir/admin_quchan2">@admin_quchan2</a>
+ </p>
+ <p>روبیکا:
+  <a href="https://rubika.ir/QUCHAN2">کانال شهر قوچان</a>
+ </p>
+ <hr>
+ <p>تمام حقوق این پایگاه خبری محفوظ است.</p>
+</footer>
+
+<script>
+let news = [
+ {
+ title:"به پایگاه خبری شهر قوچان خوش آمدید",
+ category:"شهری",
+ description:"این نخستین خبر آزمایشی سایت است. به‌زودی اخبار جدید شهرستان قوچان در این بخش منتشر خواهد شد.",
+ date:"آزمایشی",
+ image:""
+ }
+];
+
+let selected="همه";
+
+function getDate(){
+ const d=new Date();
+ document.getElementById("date").textContent=
+ new Intl.DateTimeFormat("fa-IR",{
+ dateStyle:"full"
+ }).format(d);
+}
+
+function renderNews(){
+ const q=document.getElementById("search").value.trim();
+ const grid=document.getElementById("newsGrid");
+ grid.innerHTML="";
+ const filtered=news.filter(n=>
+ (selected==="همه"||n.category===selected)&&
+ (n.title+n.description).includes(q)
+ );
+ document.getElementById("empty").style.display=
+ filtered.length?"none":"block";
+ filtered.forEach(n=>{
+  const card=document.createElement("article");
+  card.className="card";
+  if(n.image){
+   const img=document.createElement("img");
+   img.src=n.image;
+   img.alt=n.title;
+   img.onerror=()=>img.style.display="none";
+   card.appendChild(img);
+  }
+  const content=document.createElement("div");
+  content.className="card-content";
+  const tag=document.createElement("div");
+  tag.className="tag";
+  tag.textContent=n.category;
+  const title=document.createElement("h3");
+  title.textContent=n.title;
+  const desc=document.createElement("p");
+  desc.textContent=n.description;
+  const meta=document.createElement("div");
+  meta.className="meta";
+  meta.textContent=n.date;
+  content.append(tag,title,desc,meta);
+  card.appendChild(content);
+  grid.appendChild(card);
+ });
+}
+
+function filterNews(cat,btn){
+ selected=cat;
+ document.querySelectorAll(".categories button").forEach(b=>
+ b.classList.remove("active"));
+ if(btn)btn.classList.add("active");
+ else{
+  document.querySelectorAll(".categories button").forEach(b=>{
+   if(b.textContent==="همه اخبار")b.classList.add("active");
+  });
+ }
+ renderNews();
+}
+
+function addNews(){
+ const title=document.getElementById("title").value.trim();
+ const category=document.getElementById("category").value;
+ const description=document.getElementById("description").value.trim();
+ const image=document.getElementById("image").value.trim();
+ if(!title||!description){
+  alert("عنوان و متن خبر را وارد کنید.");
+  return;
+ }
+ news.unshift({
+  title,category,description,image,
+  date:new Intl.DateTimeFormat("fa-IR").format(new Date())
+ });
+ document.getElementById("title").value="";
+ document.getElementById("description").value="";
+ document.getElementById("image").value="";
+ selected="همه";
+ document.getElementById("search").value="";
+ filterNews("همه");
+ alert("خبر به‌صورت آزمایشی اضافه شد.");
+}
+
+getDate();
+renderNews();
+</script>
+</body>
+</html>
